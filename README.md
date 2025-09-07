@@ -7,7 +7,7 @@ Sudoku GUI provides a user friendly grid layout with intaractive buttons which e
 
 **THE GAME**
 
-The 9x9 grid displays a puzzle based on user dificulty level selected,users are allowed to enter numbers between  1 and 9 in cells displayed with '0'.
+The 9x9 grid displays a puzzle based on dificulty level selected,users are allowed to enter numbers between  1 and 9 in cells displayed with '0'.
 
 
 - A 'reset' button clears all entries currently made by the user and reloads the puzzle to unsolved form.
